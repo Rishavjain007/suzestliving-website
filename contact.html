@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SuzestLiving - ReMatrz</title>
+    <meta name="description" content="Get in touch with SuzestLiving for inquiries about ReMatrz mattresses, B2B partnerships, sustainable solutions, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/recycle.png">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1><span class="logo-primary">Suzest</span><span class="logo-secondary">Living</span></h1>
+                    <div class="brand-tag">ReMatrz</div>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="sustainability.html" class="nav-link">Sustainability</a></li>
+                    <li class="nav-item"><a href="process.html" class="nav-link">Process</a></li>
+                    <li class="nav-item"><a href="impact.html" class="nav-link">Impact</a></li>
+                    <li class="nav-item"><a href="why-rematrz.html" class="nav-link">Why ReMatrz</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1 class="page-hero-title">Contact Us</h1>
+                <p class="page-hero-subtitle">Let's Build a Sustainable Future Together</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Have questions about ReMatrz? Interested in partnerships? We'd love to hear from you.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                            <div class="error-message" id="phoneError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="product-inquiry">Product Inquiry</option>
+                                <option value="b2b-partnership">B2B Partnership</option>
+                                <option value="sustainability-consultation">Sustainability Consultation</option>
+                                <option value="press-media">Press & Media</option>
+                                <option value="careers">Careers</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error-message" id="subjectError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Subscribe to our newsletter for updates on sustainability and new products</label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                    
+                    <div id="formSuccess" class="form-success" style="display: none;">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Thank You!</h3>
+                        <p>Your message has been sent successfully. We'll get back to you within 24-48 hours.</p>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Our Location</h3>
+                        <p>SuzestLiving Pvt. Ltd.<br>
+                        Prayagraj, Uttar Pradesh<br>
+                        India</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-envelope"></i> Email Us</h3>
+                        <p>General Inquiries: <a href="mailto:contact@suzestliving.com">contact@suzestliving.com</a><br>
+                        B2B Partnerships: <a href="mailto:b2b@suzestliving.com">b2b@suzestliving.com</a><br>
+                        Sustainability Partnerships: <a href="mailto:sustainability@suzestliving.com">sustainability@suzestliving.com</a></p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-phone"></i> Call Us</h3>
+                        <p>Customer Service: +91-XXXXXXXXXX<br>
+                        Business Hours: 9:00 AM - 6:00 PM IST, Monday to Friday</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-users"></i> Connect With Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                            <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                            <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                            <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-clock"></i> Response Time</h3>
+                        <p>We strive to respond to all inquiries within 24-48 hours during business days. For urgent matters, please call our customer service number.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Location</h2>
+                <p class="section-subtitle">Based in Prayagraj, serving sustainable solutions across India</p>
+            </div>
+            <div class="map-container">
+                <!-- Google Maps Embed -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115132.85873099234!2d81.7460462469417!3d25.435801549393927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x398534c9b20bd49f%3A0xa2237856ad4041a!2sPrayagraj%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1690909473643!5m2!1sen!2sin" width="100%" height="450" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common inquiries</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> How long does delivery take?</h3>
+                    <p>Delivery typically takes 7-10 business days within major Indian cities, and 10-15 days for other locations. We use carbon-conscious logistics to minimize our environmental impact.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Do you offer wholesale or B2B pricing?</h3>
+                    <p>Yes, we offer special pricing for bulk orders and B2B partnerships. Please contact our B2B team at b2b@suzestliving.com for customized quotes and partnership opportunities.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> What is your return policy?</h3>
+                    <p>We offer a 100-night trial period for our mattresses. If you're not satisfied, we'll arrange a pickup and provide a full refund. The mattress will be recycled through our take-back program.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> How does the take-back program work?</h3>
+                    <p>When your ReMatrz mattress reaches end-of-life (typically after 8-10 years), contact us to schedule a free pickup. We'll recycle it into new materials, and you'll receive a discount on your next ReMatrz purchase.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Are your certifications verified?</h3>
+                    <p>Yes, all our certifications (OEKO-TEX, GRS) are issued by independent third-party organizations and are available for verification. We maintain complete transparency about our sustainability claims.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Do you ship internationally?</h3>
+                    <p>Currently, we ship within India only. However, we're exploring international expansion and would be happy to discuss specific requirements. Contact us for more information.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Make a Sustainable Choice?</h2>
+                <p>Join thousands of conscious consumers who have transformed their sleep while transforming textile waste.</p>
+                <div class="cta-buttons">
+                    <a href="products.html" class="btn btn-primary">Shop ReMatrz</a>
+                    <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary">Call Us Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <h1><span class="logo-primary">Suzest</span><span class="logo-secondary">Living</span></h1>
+                        <div class="brand-tag">ReMatrz</div>
+                    </div>
+                    <p class="tagline">Transforming textile waste into premium sleep comfort because your rest shouldn't cost the planet.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="sustainability.html">Sustainability</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Prayagraj, India</li>
+                        <li><i class="fas fa-envelope"></i> contact@suzestliving.com</li>
+                        <li><i class="fas fa-phone"></i> +91-XXXXXXXXXX</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Commitment</h3>
+                    <p>We are dedicated to creating premium certified eco-friendly products through innovative textile waste recycling technology.</p>
+                    <img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1450&q=20" alt="Sustainability Badges" class="cert-badges">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 SuzestLiving Pvt. Ltd. All rights reserved. | Director: Tanishk Kesarwani</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
